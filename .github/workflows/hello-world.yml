@@ -1,0 +1,10 @@
+name: Hello World
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+jobs:
+  hello:
+    name: Hello World
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello, World!"

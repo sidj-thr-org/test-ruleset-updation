@@ -1,0 +1,3 @@
+# test-ruleset-updation
+
+Test repository for ruleset and CODEOWNERS behaviour.
